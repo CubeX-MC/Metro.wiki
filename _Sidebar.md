@@ -1,3 +1,10 @@
-- [Commands (EN)](Commands-en)
-- [命令参考 (中文)](Commands-zh)
-- [Permissions](Permissions) <!-- create when ready -->
+- [Home](Home)
+- **Commands**
+  - [Commands (EN)](Commands-en)
+  - [命令参考 (中文)](Commands-zh)
+- **Permissions**
+  - [Permissions (EN)](Permissions-en)
+  - [权限参考 (中文)](Permissions-zh)
+- **Configuration**
+  - [Configuration (EN)](Config-en)
+  - [配置参考 (中文)](Config-zh)
