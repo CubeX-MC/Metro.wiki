@@ -1,3 +1,5 @@
+[English](Permissions-en) | **中文**
+
 # 权限参考
 
 ## 标准权限

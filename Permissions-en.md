@@ -1,3 +1,5 @@
+**English** | [中文](Permissions-zh)
+
 # Permission Reference
 
 ## Standard Permissions

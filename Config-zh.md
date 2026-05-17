@@ -1,3 +1,5 @@
+[English](Config-en) | **中文**
+
 # 配置参考
 
 主配置文件为插件数据目录下的 `config.yml`。

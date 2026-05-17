@@ -1,3 +1,5 @@
+**English** | [中文](Config-zh)
+
 # Configuration Reference
 
 The main configuration file is `config.yml` located in the plugin's data folder.

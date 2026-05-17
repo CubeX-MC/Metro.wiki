@@ -1,3 +1,5 @@
+**English** | [中文](Commands-zh)
+
 # Command Reference
 
 Main command: `/m`

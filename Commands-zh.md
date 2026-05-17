@@ -1,3 +1,5 @@
+[English](Commands-en) | **中文**
+
 # 命令参考
 
 主指令: `/m`

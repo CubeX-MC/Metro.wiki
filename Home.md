@@ -2,16 +2,16 @@
 
 Welcome to the Metro plugin wiki! Metro is a Minecraft subway transit plugin that lets administrators create automated subway lines. Players can right-click a powered rail to summon a minecart and ride automatically.
 
+**Language:** [English](Home) | [中文](Home)
+
 ## Quick Links
 
 | Page | Description |
 | :--- | :--- |
-| [Commands (EN)](Commands-en) | Complete English command reference |
-| [命令参考 (中文)](Commands-zh) | 完整中文命令参考 |
-| [Permissions (EN)](Permissions-en) | English permission reference |
-| [权限参考 (中文)](Permissions-zh) | 完整中文权限参考 |
-| [Configuration (EN)](Config-en) | English configuration reference |
-| [配置参考 (中文)](Config-zh) | 完整中文配置参考 |
+| [Commands](Commands-en) | Complete command reference |
+| [Permissions](Permissions-en) | Permission reference & trust system |
+| [Configuration](Config-en) | Configuration file reference |
+| [Addons](Addons-en) | Third-party addons for Metro |
 
 ## About
 
