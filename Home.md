@@ -1,6 +1,4 @@
-# Metro Wiki
-
-Welcome to the Metro plugin wiki! Metro is a Minecraft subway transit plugin that lets administrators create automated subway lines. Players can right-click a powered rail to summon a minecart and ride automatically.
+Metro is a Minecraft subway transit plugin that lets administrators create automated subway lines. Players can right-click a powered rail to summon a minecart and ride automatically.
 
 **Language:** [English](Home) | [中文](Home)
 
