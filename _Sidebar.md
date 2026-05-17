@@ -1,5 +1,7 @@
 - [Home](Home)
+- [Quick Start](QuickStart-en)
 - [Commands](Commands-en)
 - [Permissions](Permissions-en)
 - [Configuration](Config-en)
 - [Addons](Addons-en)
+- [Build](Build-en)

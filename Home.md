@@ -6,10 +6,12 @@ Metro is a Minecraft subway transit plugin that lets administrators create autom
 
 | Page | Description |
 | :--- | :--- |
+| [Quick Start](QuickStart-en) | Get started with your first line and stop |
 | [Commands](Commands-en) | Complete command reference |
 | [Permissions](Permissions-en) | Permission reference & trust system |
 | [Configuration](Config-en) | Configuration file reference |
 | [Addons](Addons-en) | Third-party addons for Metro |
+| [Build](Build-en) | Building from source |
 
 ## About
 

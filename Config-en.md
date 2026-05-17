@@ -4,6 +4,16 @@
 
 The main configuration file is `config.yml` located in the plugin's data folder.
 
+Other data files in the plugin folder:
+
+| File | Purpose |
+| :--- | :--- |
+| `config.yml` | Global settings (display, sounds, minecart behavior) |
+| `lines.yml` | Line data storage |
+| `stops.yml` | Stop data storage |
+| `portals.yml` | Portal data storage |
+| `lang/` | Localization files directory |
+
 ---
 
 ## titles
