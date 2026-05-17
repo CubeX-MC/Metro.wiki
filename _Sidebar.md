@@ -1,2 +1,3 @@
-1. Commands
-2. Permissions
+- [Commands (EN)](Commands-en)
+- [命令参考 (中文)](Commands-zh)
+- [Permissions](Permissions) <!-- create when ready -->
