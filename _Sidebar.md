@@ -1,4 +1,3 @@
-- [Home](Home)
 - [Quick Start](QuickStart-en)
 - [Commands](Commands-en)
 - [Permissions](Permissions-en)
